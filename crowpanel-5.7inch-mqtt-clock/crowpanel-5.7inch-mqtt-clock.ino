@@ -1,3 +1,12 @@
+/*
+By Ivan RIO | https://youtube.com/@rio_diy
+
+Based on:
+https://github.com/Elecrow-RD/CrowPanel-ESP32-5.79-E-paper-HMI-Display-with-272-792/tree/master/example/arduino/Demos/5.79_wifi_http_openweather
+and
+https://github.com/kotamorishi/weather-crow5.7
+*/
+
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <Arduino_JSON.h>
